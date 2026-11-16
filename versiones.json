@@ -21,10 +21,10 @@
       "notas": "Instalador UMAgent-1.2.0-Setup.exe en el repo privado umcontrol (no se publica aquí). Instalación silenciosa conservando el nombre: /VERYSILENT /SUPPRESSMSGBOXES /TASKS=firewall /NAME=<máquina>."
     },
     "ingestactrl": {
-      "version": "1.4.1",
-      "publicada": "2026-11-06",
+      "version": "1.4.2",
+      "publicada": "2026-11-16",
       "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/ingestactrl/releases/latest",
-      "notas": "Etiquetas móvil y fijo cuando el nombre de la conexión lo deja claro, sin enviar IP fuera. Se despliega con scripts/deploy_vm.sh."
+      "notas": "Análisis para el MCR en cada señal: entrelazado, PsF o progresivo (1080i50, 1080PsF25…), color, GOP, bitrates y estado de la conexión SRT del emisor. Vúmetros sobre la imagen. Se despliega con scripts/deploy_vm.sh."
     },
     "stage": {
       "version": "1.3.0",
