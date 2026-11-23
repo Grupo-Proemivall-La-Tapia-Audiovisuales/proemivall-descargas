@@ -9,10 +9,10 @@
       "notas": "Instalador (Setup.exe) y versión portable. Aviso de versiones nuevas; la API local ya no acepta órdenes de páginas web; .NET 10."
     },
     "umcontrol": {
-      "version": "1.4.0",
-      "publicada": "2026-11-22",
-      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/v1.4.0",
-      "notas": "Instalador en el repo privado umcontrol (no se publica aquí). FieldCast en Contribución; vídeo, audio, envío total, conexión y gráfica de estabilidad del envío iguales para todos los encoders. Instalar cuando no haya directo."
+      "version": "1.4.1",
+      "publicada": "2026-11-23",
+      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/v1.4.1",
+      "notas": "Instalador en el repo privado umcontrol (no se publica aquí). FieldCast en Contribución; vídeo, audio, envío total, conexión (con cifrado y latencia) y gráfica de estabilidad del envío iguales para todos los encoders. Instalar cuando no haya directo."
     },
     "umagent": {
       "version": "1.2.0",
