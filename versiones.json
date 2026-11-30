@@ -9,16 +9,16 @@
       "notas": "Instalador (Setup.exe) y versión portable. Aviso de versiones nuevas; la API local ya no acepta órdenes de páginas web; .NET 10."
     },
     "umcontrol": {
-      "version": "1.4.3",
-      "publicada": "2026-11-23",
-      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/v1.4.3",
-      "notas": "Instalador en el repo privado umcontrol (no se publica aquí). FieldCast en Contribución; vídeo, audio, envío total, conexión y estabilidad del envío iguales para todos los encoders; la web arranca aunque la IP guardada sea de otra red. Instalar cuando no haya directo."
+      "version": "1.5.0",
+      "publicada": "2026-11-30",
+      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/v1.5.0",
+      "notas": "Instalador en el repo privado umcontrol (no se publica aquí). NOC: mapa de red por VLAN con cada tarjeta en su puerto, monitor PTP (solo escucha) y comprobación de Dante componente a componente que recuerda lo que arregló cada fallo. Conviene actualizar a la vez umagent 1.3. Instalar cuando no haya directo, con la casilla de cortafuegos marcada."
     },
     "umagent": {
-      "version": "1.2.0",
-      "publicada": "2026-10-30",
-      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/umagent-v1.2.0",
-      "notas": "Instalador UMAgent-1.2.0-Setup.exe en el repo privado umcontrol (no se publica aquí). Instalación silenciosa conservando el nombre: /VERYSILENT /SUPPRESSMSGBOXES /TASKS=firewall /NAME=<máquina>."
+      "version": "1.3.0",
+      "publicada": "2026-11-30",
+      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/umagent-v1.3.0",
+      "notas": "Instalador UMAgent-1.3.0-Setup.exe en el repo privado umcontrol (no se publica aquí). Nuevo: lee en solo lectura la configuración de Dante del PC (tarjetas, EEE, ASPM, servicios) y la MAC de cada tarjeta para el mapa de red. Instalar primero en los PC con Dante Virtual Soundcard. Silenciosa conservando el nombre: /VERYSILENT /SUPPRESSMSGBOXES /TASKS=firewall /NAME=<máquina>."
     },
     "ingestactrl": {
       "version": "1.4.2",
