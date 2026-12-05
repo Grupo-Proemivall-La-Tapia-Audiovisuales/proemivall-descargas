@@ -9,16 +9,16 @@
       "notas": "Instalador (Setup.exe) y versión portable. Aviso de versiones nuevas; la API local ya no acepta órdenes de páginas web; .NET 10."
     },
     "umcontrol": {
-      "version": "1.5.1",
-      "publicada": "2026-11-30",
-      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/v1.5.1",
-      "notas": "Instalador en el repo privado umcontrol (no se publica aquí). Igual que la 1.5.0 (NOC: mapa de red por VLAN con cada tarjeta en su puerto, monitor PTP que solo escucha y comprobación de Dante que recuerda lo que arregló cada fallo) más dos arreglos de empaquetado. Instalar esta y no la 1.5.0, junto con umagent 1.3. Cuando no haya directo y con la casilla de cortafuegos marcada."
+      "version": "1.6.1",
+      "publicada": "2026-12-05",
+      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/v1.6.1",
+      "notas": "Instalador en el repo privado umcontrol (no se publica aquí). Primera final de la serie 1.6: visor de FieldCast en Contribución, regla Dante desde el NOC, reloj Dante desde el PTP (el AVIO como puente, no segundo master), diagnóstico Dante sin falsos fallos y mapa de red del NOC con puertos de cada switch. Instalar junto con umagent 1.4. Cuando no haya directo y con la casilla de cortafuegos marcada."
     },
     "umagent": {
-      "version": "1.3.0",
-      "publicada": "2026-11-30",
-      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/umagent-v1.3.0",
-      "notas": "Instalador UMAgent-1.3.0-Setup.exe en el repo privado umcontrol (no se publica aquí). Nuevo: lee en solo lectura la configuración de Dante del PC (tarjetas, EEE, ASPM, servicios) y la MAC de cada tarjeta para el mapa de red. Instalar primero en los PC con Dante Virtual Soundcard. Silenciosa conservando el nombre: /VERYSILENT /SUPPRESSMSGBOXES /TASKS=firewall /NAME=<máquina>."
+      "version": "1.4.0",
+      "publicada": "2026-12-03",
+      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/umagent-v1.4.0",
+      "notas": "Instalador UMAgent-1.4.0-Setup.exe en el repo privado umcontrol (no se publica aquí). Nuevo: comprueba la regla Dante cada 5 min y la aplica o deshace por orden de UMControl 1.6 (con clave; sin ella, solo lectura). Silenciosa conservando el nombre: /VERYSILENT /SUPPRESSMSGBOXES /TASKS=firewall /NAME=<máquina>."
     },
     "ingestactrl": {
       "version": "1.4.3",
