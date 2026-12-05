@@ -12,13 +12,13 @@
       "version": "1.6.1",
       "publicada": "2026-12-05",
       "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/v1.6.1",
-      "notas": "Instalador en el repo privado umcontrol (no se publica aquí). Primera final de la serie 1.6: visor de FieldCast en Contribución, regla Dante desde el NOC, reloj Dante desde el PTP (el AVIO como puente, no segundo master), diagnóstico Dante sin falsos fallos y mapa de red del NOC con puertos de cada switch. Instalar junto con umagent 1.4. Cuando no haya directo y con la casilla de cortafuegos marcada."
+      "notas": "Instalador en el repo privado umcontrol (no se publica aquí). Primera final de la serie 1.6: visor de FieldCast en Contribución, regla Dante desde el NOC, reloj Dante desde el PTP (el AVIO como puente, no segundo master), diagnóstico Dante sin falsos fallos y mapa de red del NOC con puertos de cada switch. Instalar junto con umagent 1.4.1. Cuando no haya directo y con la casilla de cortafuegos marcada."
     },
     "umagent": {
-      "version": "1.4.0",
-      "publicada": "2026-12-03",
-      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/umagent-v1.4.0",
-      "notas": "Instalador UMAgent-1.4.0-Setup.exe en el repo privado umcontrol (no se publica aquí). Nuevo: comprueba la regla Dante cada 5 min y la aplica o deshace por orden de UMControl 1.6 (con clave; sin ella, solo lectura). Silenciosa conservando el nombre: /VERYSILENT /SUPPRESSMSGBOXES /TASKS=firewall /NAME=<máquina>."
+      "version": "1.4.1",
+      "publicada": "2026-12-05",
+      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/umagent-v1.4.1",
+      "notas": "Instalador UMAgent-1.4.1-Setup.exe en el repo privado umcontrol (no se publica aquí). La 1.4.0 (regla Dante comprobada cada 5 min y aplicada por orden de UMControl 1.6, con clave) más el re-anuncio por mDNS si cambia la red: al arrancar con Windows antes de tener IP, UMControl ya no deja de ver la máquina. Silenciosa conservando el nombre: /VERYSILENT /SUPPRESSMSGBOXES /TASKS=firewall /NAME=<máquina>."
     },
     "ingestactrl": {
       "version": "1.4.3",
