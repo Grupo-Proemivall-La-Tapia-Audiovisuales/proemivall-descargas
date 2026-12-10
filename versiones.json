@@ -9,16 +9,16 @@
       "notas": "Instalador (Setup.exe) y versión portable. Aviso de versiones nuevas; la API local ya no acepta órdenes de páginas web; .NET 10."
     },
     "umcontrol": {
-      "version": "1.6.2",
+      "version": "1.6.3",
       "publicada": "2026-12-10",
-      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/v1.6.2",
-      "notas": "Instalador en el repo privado umcontrol (no se publica aquí). La 1.6.1 más cada alarma abierta en /metrics (qué es, de qué equipo y su prioridad) para que el panel de salud diga cuál es. Instalar junto con umagent 1.5.2. Cuando no haya directo."
+      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/v1.6.3",
+      "notas": "Instalador en el repo privado umcontrol (no se publica aquí). La 1.6.2 más: lee por dirección fija los agentes que no se anuncian (agentes-fijos.json, regla de convivencia con Dante Discovery) y el detalle de cada alarma en /metrics. Instalar junto con umagent 1.5.3. Cuando no haya directo."
     },
     "umagent": {
-      "version": "1.5.2",
+      "version": "1.5.3",
       "publicada": "2026-12-10",
-      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/umagent-v1.5.2",
-      "notas": "Instalador UMAgent-1.5.2-Setup.exe en el repo privado umcontrol (no se publica aquí). La 1.5.0 más: responde aunque Windows tenga los contadores de rendimiento rotos (cada apartado del estado por separado) y se vuelve a anunciar si cambian sus IP. Con Bitdefender, ejecutar el instalador desde C:\\ProgramData\\UMAgent (excluida). Silenciosa conservando el nombre: /VERYSILENT /SUPPRESSMSGBOXES /TASKS=firewall /NAME=<máquina>."
+      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/umagent-v1.5.3",
+      "notas": "Instalador UMAgent-1.5.3-Setup.exe en el repo privado umcontrol (no se publica aquí). Convivencia con Dante: espera a Dante Discovery, se anuncia solo por la red de gestión y nunca le disputa el puerto mDNS (si Dante lo tiene, UMControl lo lee por dirección fija). Responde aunque Windows tenga los contadores rotos. Con Bitdefender, ejecutar el instalador desde C:\\ProgramData\\UMAgent (excluida). Silenciosa conservando el nombre: /VERYSILENT /SUPPRESSMSGBOXES /TASKS=firewall /NAME=<máquina>."
     },
     "ingestactrl": {
       "version": "1.4.3",
