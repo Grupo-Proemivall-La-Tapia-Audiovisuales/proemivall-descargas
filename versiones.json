@@ -9,16 +9,16 @@
       "notas": "Instalador (Setup.exe) y versión portable. Aviso de versiones nuevas; la API local ya no acepta órdenes de páginas web; .NET 10."
     },
     "umcontrol": {
-      "version": "1.6.1",
-      "publicada": "2026-12-05",
-      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/v1.6.1",
-      "notas": "Instalador en el repo privado umcontrol (no se publica aquí). Primera final de la serie 1.6: visor de FieldCast en Contribución, regla Dante desde el NOC, reloj Dante desde el PTP (el AVIO como puente, no segundo master), diagnóstico Dante sin falsos fallos y mapa de red del NOC con puertos de cada switch. Instalar junto con umagent 1.5.0. Cuando no haya directo y con la casilla de cortafuegos marcada."
+      "version": "1.6.2",
+      "publicada": "2026-12-10",
+      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/v1.6.2",
+      "notas": "Instalador en el repo privado umcontrol (no se publica aquí). La 1.6.1 más cada alarma abierta en /metrics (qué es, de qué equipo y su prioridad) para que el panel de salud diga cuál es. Instalar junto con umagent 1.5.2. Cuando no haya directo."
     },
     "umagent": {
-      "version": "1.5.0",
-      "publicada": "2026-12-09",
-      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/umagent-v1.5.0",
-      "notas": "Instalador UMAgent-1.5.0-Setup.exe en el repo privado umcontrol (no se publica aquí). La 1.4.1 más el aviso directo al panel de salud para los PC de producción cuando salen sin la unidad: al arrancar y cada 6 h, nunca con vMix, OBS, FieldCast o FFmpeg abiertos; firmado y sin órdenes de vuelta. Alta con scripts/alta-panel.ps1. Silenciosa conservando el nombre: /VERYSILENT /SUPPRESSMSGBOXES /TASKS=firewall /NAME=<máquina>."
+      "version": "1.5.2",
+      "publicada": "2026-12-10",
+      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/umagent-v1.5.2",
+      "notas": "Instalador UMAgent-1.5.2-Setup.exe en el repo privado umcontrol (no se publica aquí). La 1.5.0 más: responde aunque Windows tenga los contadores de rendimiento rotos (cada apartado del estado por separado) y se vuelve a anunciar si cambian sus IP. Con Bitdefender, ejecutar el instalador desde C:\\ProgramData\\UMAgent (excluida). Silenciosa conservando el nombre: /VERYSILENT /SUPPRESSMSGBOXES /TASKS=firewall /NAME=<máquina>."
     },
     "ingestactrl": {
       "version": "1.4.3",
