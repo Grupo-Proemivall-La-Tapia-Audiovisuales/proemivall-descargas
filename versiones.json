@@ -9,10 +9,10 @@
       "notas": "Instalador (Setup.exe) y versión portable. Aviso de versiones nuevas; la API local ya no acepta órdenes de páginas web; .NET 10."
     },
     "umcontrol": {
-      "version": "1.6.3",
+      "version": "1.6.4",
       "publicada": "2026-12-10",
-      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/v1.6.3",
-      "notas": "Instalador en el repo privado umcontrol (no se publica aquí). La 1.6.2 más: lee por dirección fija los agentes que no se anuncian (agentes-fijos.json, regla de convivencia con Dante Discovery) y el detalle de cada alarma en /metrics. Instalar junto con umagent 1.5.3. Cuando no haya directo."
+      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/umcontrol/releases/tag/v1.6.4",
+      "notas": "Instalador en el repo privado umcontrol (no se publica aquí). La 1.6.3 más: /api/control/v1/estado (todo en una llamada) y el módulo de Companion «Proemivall» (Grafex, ShuttleReplay y UMControl en un solo módulo, con la IP de cada uno), descargable en /static/companion/companion-module-proemivall.tgz. Sustituye al módulo propio de Grafex. umagent sigue en 1.5.3. Cuando no haya directo."
     },
     "umagent": {
       "version": "1.5.3",
