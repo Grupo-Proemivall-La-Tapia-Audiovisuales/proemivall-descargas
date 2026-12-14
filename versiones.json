@@ -21,10 +21,10 @@
       "notas": "Instalador UMAgent-1.5.3-Setup.exe en el repo privado umcontrol (no se publica aquí). Convivencia con Dante: espera a Dante Discovery, se anuncia solo por la red de gestión y nunca le disputa el puerto mDNS (si Dante lo tiene, UMControl lo lee por dirección fija). Responde aunque Windows tenga los contadores rotos. Con Bitdefender, ejecutar el instalador desde C:\\ProgramData\\UMAgent (excluida). Silenciosa conservando el nombre: /VERYSILENT /SUPPRESSMSGBOXES /TASKS=firewall /NAME=<máquina>."
     },
     "ingestactrl": {
-      "version": "1.4.3",
-      "publicada": "2026-11-24",
+      "version": "1.5.0",
+      "publicada": "2026-12-14",
       "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/ingestactrl",
-      "notas": "Registro de quién ve cada señal (cuánto tiempo y si su conexión fue estable) y avisos de fallos en directo. Se despliega con scripts/deploy_vm.sh."
+      "notas": "Apartado Seguridad: solo entran desde fuera las fuentes autorizadas con su clave, lista negra de IP y bloqueo de quien recibe una señal. Páginas de error propias y menú como en Walle. Se despliega con scripts/deploy_vm.sh."
     },
     "stage": {
       "version": "1.3.2",
