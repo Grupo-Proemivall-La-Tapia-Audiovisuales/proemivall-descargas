@@ -1,0 +1,51 @@
+# Ganchos antes de cada commit y de cada push (plantilla de proemivall-comprobaciones, fijada por SHA; línea base en
+# .comprobaciones/base.json). Tras fusionar: «uvx pre-commit@4.7.0 install». Nunca --no-verify.
+default_install_hook_types: [pre-commit, pre-push]
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+      - id: check-yaml
+        args: [--unsafe]
+      - id: check-json
+      - id: check-toml
+      - id: check-merge-conflict
+      - id: detect-private-key
+      - id: no-commit-to-branch
+        args: [--branch, main]
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.28.0
+    hooks:
+      - id: gitleaks
+  - repo: https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/proemivall-comprobaciones
+    rev: 57b6b434b5c0bdc0e306b3d9c2febabb3ae0eaa1
+    hooks:
+      - id: terminos-privados
+      - id: sin-datos-de-acceso
+      - id: rsync-sin-borrar-secretos
+      - id: ficheros-grandes
+      - id: documentos-en-indice
+      - id: ruff
+      - id: ruff-formato
+  - repo: local
+    hooks:
+      - id: versiones
+        name: versiones.json con lo que esperan sus lectores
+        entry: make versiones
+        language: system
+        pass_filenames: false
+        files: ^versiones\.json$|^scripts/comprobar_versiones\.py$
+      - id: no-repetir
+        name: Errores ya cometidos (.comprobaciones/no-repetir.toml)
+        entry: make no-repetir
+        language: system
+        pass_filenames: false
+      - id: seguridad
+        name: Seguridad (secretos) antes de subir
+        entry: make security
+        language: system
+        pass_filenames: false
+        always_run: true
+        stages: [pre-push]

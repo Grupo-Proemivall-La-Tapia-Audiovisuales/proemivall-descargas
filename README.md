@@ -29,6 +29,16 @@ Formato: `apps.<nombre>.version` (números separados por puntos, sin `v`), `publ
 `descarga` (enlace) y `notas` (una línea). El panel solo acepta la lista si cada app tiene una
 `version` con números: un fichero roto no se propaga (las apps se quedan con la última buena).
 
+## Comprobaciones
+
+`make check` antes de cada cambio de `versiones.json` (acaba en «CHECK: SIN PROBLEMAS», 2 s): comprobaciones comunes de
+`proemivall-comprobaciones`, secretos (gitleaks), JSON válido y sin cargas de terceros, y `make versiones`: cada app con
+los campos que leen el panel de salud y las apps (`version`, `publicada`, `descarga`, `notas`), las claves que lee alguien
+(umcontrol, umagent, ingestactrl, streamctrl, stage, shuttlereplay, fieldcast), versión SemVer `X.Y.Z` sin `v` (StreamCtrl
+con dos cifras, como dice el estándar), fecha `AAAA-MM-DD`, enlace https a un repo de la organización y, si es una release,
+de la misma versión. `make security` va en cada push; `make help` da la lista. Nunca `--no-verify`. Tras fusionar, una
+vez: `uvx pre-commit@4.7.0 install`.
+
 ## Al publicar una versión nueva de cualquier aplicación
 
 1. Subir el número de versión en el código de la aplicación.

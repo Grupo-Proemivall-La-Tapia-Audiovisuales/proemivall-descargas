@@ -1,0 +1,8 @@
+# Errores ya cometidos convertidos en comprobación (los lee scripts/no_repetir.py; «make no-repetir»). La forma de
+# versiones.json la comprueba scripts/comprobar_versiones.py («make versiones»).
+
+[[regla]]
+nombre = "sin-no-verify"
+patron = '--no-verify'
+ficheros = ["*.sh", "*.py", "Makefile"]
+por_que = "Regla común: nunca saltarse pre-commit; se arregla el código o la comprobación"

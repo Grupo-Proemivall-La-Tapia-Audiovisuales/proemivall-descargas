@@ -1,0 +1,4 @@
+# Ajustes de las comprobaciones comunes (proemivall-comprobaciones) para proemivall-descargas.
+[documentos-en-indice]
+indice = "README.md"
+fuera_del_indice = ["CHANGELOG.md", "CLAUDE.md", "LICENSE.md", "PENDIENTES.md", "SECURITY.md"]
