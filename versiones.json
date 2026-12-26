@@ -37,6 +37,12 @@
       "publicada": "2026-11-07",
       "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/streamctrl/releases/latest",
       "notas": "Interfaz más legible con los colores de siempre: letra mínima de 12 px, fuentes alojadas en el servidor e índice en Ajustes. Desplegar sin emisión."
+    },
+    "fieldcast": {
+      "version": "2.6.0",
+      "publicada": "2026-12-14",
+      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/FieldCast/releases/tag/v2.6.0",
+      "notas": "Instalador y zip portable en el repo privado FieldCast (no se publica aquí). Patrones de prueba, teletexto OP-47, MPTS, retardo por destino, salida SDI y SCTE-35; todo lo nuevo viene apagado. Instalar sin emisión."
     }
   }
 }
