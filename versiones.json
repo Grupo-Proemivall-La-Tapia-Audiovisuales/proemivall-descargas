@@ -21,10 +21,10 @@
       "notas": "Instalador UMAgent-1.5.3-Setup.exe en el repo privado umcontrol (no se publica aquí). Convivencia con Dante: espera a Dante Discovery, se anuncia solo por la red de gestión y nunca le disputa el puerto mDNS (si Dante lo tiene, UMControl lo lee por dirección fija). Responde aunque Windows tenga los contadores rotos. Con Bitdefender, ejecutar el instalador desde C:\\ProgramData\\UMAgent (excluida). Silenciosa conservando el nombre: /VERYSILENT /SUPPRESSMSGBOXES /TASKS=firewall /NAME=<máquina>."
     },
     "ingestactrl": {
-      "version": "1.5.2",
-      "publicada": "2026-12-21",
+      "version": "1.6.0",
+      "publicada": "2026-12-26",
       "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/ingestactrl",
-      "notas": "Entrada RTMP cifrada (RTMPS) además de la de siempre: el panel ve, cuenta y expulsa a quien emite o recibe por RTMPS. De la 1.5.1: calidad de salida 1080p50, monitores HLS y WebRTC más estables. Se despliega con scripts/deploy_vm.sh."
+      "notas": "Destinos de emisión desde Walle (próximas 48 h, listos para activar; no arranca reenvíos), latencia SRT bien aplicada, Stream ID y passphrase SRT con caracteres especiales, la contraseña SRT ya no llega al navegador. El aviso de versiones lee la lista del panel. Se despliega con scripts/deploy_vm.sh."
     },
     "stage": {
       "version": "1.3.3",
@@ -33,10 +33,10 @@
       "notas": "Las preguntas del público solo se aceptan desde la propia página, con un tope por red y sin perder las pendientes cuando la cola se llena. Se despliega en la VM media."
     },
     "streamctrl": {
-      "version": "13.12",
+      "version": "13.12.0",
       "publicada": "2026-11-07",
       "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/streamctrl/releases/latest",
-      "notas": "Interfaz más legible con los colores de siempre: letra mínima de 12 px, fuentes alojadas en el servidor e índice en Ajustes. Desplegar sin emisión."
+      "notas": "13.12.0: mismo programa que la 13.12, numerado con tres cifras; el aviso de versiones lee la lista del panel (sin repo público). Interfaz más legible con los colores de siempre: letra mínima de 12 px, fuentes alojadas en el servidor e índice en Ajustes. Desplegar sin emisión."
     },
     "fieldcast": {
       "version": "2.6.0",

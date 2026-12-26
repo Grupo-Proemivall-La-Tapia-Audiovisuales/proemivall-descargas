@@ -6,6 +6,29 @@ privado; aquí solo está el aviso de versiones (y los instaladores antiguos de 
 0.5.0 y UMControl 1.2.x). Las versiones nuevas llevan el instalador en la release de su propio
 repo privado.
 
+Es el único repositorio **público** del grupo. Lo leen las aplicaciones (para avisar de versiones
+nuevas) y el panel de salud interno (para saber cuál es la última de cada una).
+
+## Qué hay y en qué está escrito
+
+| Fichero | Qué es |
+|---|---|
+| `versiones.json` | Aviso de versiones (JSON, sin código) |
+| Releases de GitHub | Instaladores de los programas que se instalan en un PC (`<app>-v<versión>`) |
+| [SECURITY.md](SECURITY.md) | Cómo avisar de un fallo de seguridad |
+| [PENDIENTES.md](PENDIENTES.md) | Lo pendiente de este repo |
+| [CLAUDE.md](CLAUDE.md) | Reglas para trabajar en él con Claude |
+
+No hay código que compilar, arrancar ni desplegar: se publica al subir a `main` (lo sirve
+`raw.githubusercontent.com`). No lleva número de versión propio ni `CHANGELOG.md`: el historial es el
+de los commits («IngestaCtrl 1.5.2», «STAGE 1.3.3»…).
+
+Para comprobar que el JSON es válido antes de subirlo:
+
+```
+python3 -m json.tool versiones.json > /dev/null
+```
+
 ## `versiones.json`
 
 Las aplicaciones lo usan al arrancar y cada 6 horas para **avisar** de que hay una versión
@@ -16,8 +39,10 @@ público): el panel de salud lo lee con su token de solo lectura y deja una copi
 de nuestra red (ver «Versiones publicadas para las aplicaciones» en el README de
 `proemivall-salud`):
 
-- VM (IngestaCtrl, Stage, StreamCtrl): `http://192.168.1.130:8088/datos/versiones-publicadas.json`
-- PC del carro (UMControl, umagent, ShuttleReplay): `http://<IP de Tailscale del proxy>:9320/versiones.json`
+- VM (IngestaCtrl, Stage, StreamCtrl): `datos/versiones-publicadas.json` del panel de salud, por la red interna
+- PC del carro (UMControl, umagent, ShuttleReplay): `versiones.json` del proxy, solo por Tailscale
+
+(las direcciones exactas, en el `updates.py` de cada aplicación).
 
 Para mirarlo desde el Mac (vale con el repo público o privado):
 
