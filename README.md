@@ -23,4 +23,27 @@ Formato: `apps.<nombre>.version` (números separados por puntos, sin `v`), `publ
    `<app>-v<versión>` con el instalador.
 3. Actualizar su entrada en `versiones.json` (`version`, `publicada`, `descarga`, `notas`).
 
-Si no se hace el paso 3, nadie se entera de la versión nueva.
+Si no se hace el paso 3, nadie se entera de la versión nueva. Estándar común de versiones (SemVer,
+`CHANGELOG.md`, etiqueta `vX.Y.Z`, release): `docs/VERSIONES.md` de `proemivall-comprobaciones`.
+
+## Preparadas, sin publicar todavía
+
+Programas que irán en los cinco PC de producción (Miguel, 26 dic 2026). El panel de salud ya los espera
+(`PROPIAS_PC` de `proemivall-salud/salud/versiones.py`) y no los marca «Falta» mientras no tengan entrada aquí.
+**No se añaden hasta que exista la release con instalador** (no se anuncia lo que no se puede instalar).
+
+| Clave | Programa | Nombre en Windows (`DisplayName`) | Repo |
+|---|---|---|---|
+| `proemivall-ocr` | Proemivall OCR | `Proemivall OCR` | `lector-marcadores-ocr` (versión en `pyproject.toml`) |
+| `remotectrl` | agente de remotectrl | `remotectrl` | `remotectrl` (versión en `gateway/Directory.Build.props`) |
+
+Entrada de ejemplo, para la primera versión:
+
+```json
+"proemivall-ocr": {
+  "version": "0.1.0",
+  "publicada": "AAAA-MM-DD",
+  "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/lector-marcadores-ocr/releases/tag/v0.1.0",
+  "notas": "Instalador en el repo privado (no se publica aquí). Una línea con lo que trae."
+}
+```
