@@ -4,6 +4,29 @@ Versiones publicadas de las aplicaciones internas de Grupo Proemivall
 (La Tapia Audiovisuales, S.L.). El código fuente de cada una vive en su repositorio
 privado; aquí solo están los instaladores y el aviso de versiones.
 
+Es el único repositorio **público** del grupo. Lo leen las aplicaciones (para avisar de versiones
+nuevas) y el panel de salud interno (para saber cuál es la última de cada una).
+
+## Qué hay y en qué está escrito
+
+| Fichero | Qué es |
+|---|---|
+| `versiones.json` | Aviso de versiones (JSON, sin código) |
+| Releases de GitHub | Instaladores de los programas que se instalan en un PC (`<app>-v<versión>`) |
+| [SECURITY.md](SECURITY.md) | Cómo avisar de un fallo de seguridad |
+| [PENDIENTES.md](PENDIENTES.md) | Lo pendiente de este repo |
+| [CLAUDE.md](CLAUDE.md) | Reglas para trabajar en él con Claude |
+
+No hay código que compilar, arrancar ni desplegar: se publica al subir a `main` (lo sirve
+`raw.githubusercontent.com`). No lleva número de versión propio ni `CHANGELOG.md`: el historial es el
+de los commits («IngestaCtrl 1.5.2», «STAGE 1.3.3»…).
+
+Para comprobar que el JSON es válido antes de subirlo:
+
+```
+python3 -m json.tool versiones.json > /dev/null
+```
+
 ## `versiones.json`
 
 Las aplicaciones lo leen al arrancar y cada 6 horas para **avisar** de que hay una versión
