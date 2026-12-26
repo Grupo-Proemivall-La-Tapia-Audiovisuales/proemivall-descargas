@@ -39,8 +39,10 @@ público): el panel de salud lo lee con su token de solo lectura y deja una copi
 de nuestra red (ver «Versiones publicadas para las aplicaciones» en el README de
 `proemivall-salud`):
 
-- VM (IngestaCtrl, Stage, StreamCtrl): `http://192.168.1.130:8088/datos/versiones-publicadas.json`
-- PC del carro (UMControl, umagent, ShuttleReplay): `http://<IP de Tailscale del proxy>:9320/versiones.json`
+- VM (IngestaCtrl, Stage, StreamCtrl): `datos/versiones-publicadas.json` del panel de salud, por la red interna
+- PC del carro (UMControl, umagent, ShuttleReplay): `versiones.json` del proxy, solo por Tailscale
+
+(las direcciones exactas, en el `updates.py` de cada aplicación).
 
 Para mirarlo desde el Mac (vale con el repo público o privado):
 
