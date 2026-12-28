@@ -43,6 +43,12 @@
       "publicada": "2026-12-14",
       "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/FieldCast/releases/tag/v2.6.0",
       "notas": "Instalador y zip portable en el repo privado FieldCast (no se publica aquí). Patrones de prueba, teletexto OP-47, MPTS, retardo por destino, salida SDI y SCTE-35; todo lo nuevo viene apagado. Instalar sin emisión."
+    },
+    "proemivall-ocr": {
+      "version": "0.3.0",
+      "publicada": "2026-12-28",
+      "descarga": "https://github.com/Grupo-Proemivall-La-Tapia-Audiovisuales/lector-marcadores-ocr/releases/tag/v0.3.0",
+      "notas": "Instalador (Setup.exe) en el repo privado lector-marcadores-ocr (no se publica aquí). Primera versión: tiempo muerto en campo aparte con el reloj congelado, varios marcadores a la vez y orden lógico entre campos."
     }
   }
 }
